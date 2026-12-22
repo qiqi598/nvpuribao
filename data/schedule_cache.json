@@ -83,14 +83,14 @@
       "username": "MGM_TG88",
       "working_count": 3,
       "resting_count": 0,
-      "msg_link": "https://t.me/MGM_TG88/50446"
+      "msg_link": "https://t.me/MGM_TG88/50471"
     },
     "胡春": {
       "district": "上城区",
       "username": "hzhc999999",
-      "working_count": 4,
+      "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/hzhc999999/72350"
+      "msg_link": "https://t.me/hzhc999999/72353"
     },
     "芒果": {
       "district": "上城区",
@@ -99,12 +99,19 @@
       "resting_count": 2,
       "msg_link": "https://t.me/xnnp001/16462"
     },
+    "莱茵河": {
+      "district": "上城区",
+      "username": "laiyinhenp",
+      "working_count": 7,
+      "resting_count": 0,
+      "msg_link": "https://t.me/laiyinhenp/188"
+    },
     "萌兔": {
       "district": "上城区",
       "username": "hzmtnvpu",
-      "working_count": 2,
+      "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/hzmtnvpu/12772"
+      "msg_link": "https://t.me/hzmtnvpu/12771"
     },
     "西西里": {
       "district": "上城区",
@@ -147,6 +154,13 @@
       "working_count": 5,
       "resting_count": 0,
       "msg_link": "https://t.me/miumiuOvO7/72475"
+    },
+    "不晚": {
+      "district": "拱墅区",
+      "username": "buwanlianai2026",
+      "working_count": 2,
+      "resting_count": 0,
+      "msg_link": "https://t.me/buwanlianai2026/428922"
     },
     "奶芙萌屋": {
       "district": "拱墅区",
@@ -204,6 +218,13 @@
       "resting_count": 0,
       "msg_link": "https://t.me/tonghuazhen_xiaofeifei/105250"
     },
+    "胡桃": {
+      "district": "拱墅区",
+      "username": "hutaozhuoyou",
+      "working_count": 8,
+      "resting_count": 0,
+      "msg_link": "https://t.me/hutaozhuoyou/183509"
+    },
     "薇薇安": {
       "district": "拱墅区",
       "username": "weiweiannvpu",
@@ -244,7 +265,7 @@
       "username": "musinvpult",
       "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/musinvpult/153563"
+      "msg_link": "https://t.me/musinvpult/153718"
     },
     "梵乐": {
       "district": "滨江区",
@@ -322,6 +343,13 @@
       "working_count": 5,
       "resting_count": 3,
       "msg_link": "https://t.me/TJT_daxue/6495"
+    },
+    "棉花棠": {
+      "district": "钱塘区",
+      "username": "mhtnpg",
+      "working_count": 1,
+      "resting_count": 0,
+      "msg_link": "https://t.me/mhtnpg/76671"
     }
   }
 }
