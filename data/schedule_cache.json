@@ -190,6 +190,13 @@
       "resting_count": 0,
       "msg_link": "https://t.me/keqiansq888/70484"
     },
+    "桃幼岛": {
+      "district": "萧山区",
+      "username": "ytwjl",
+      "working_count": 10,
+      "resting_count": 0,
+      "msg_link": "https://t.me/ytwjl/141047"
+    },
     "碧蓝之海": {
       "district": "萧山区",
       "username": "hzblzhnppd",
@@ -203,6 +210,13 @@
       "working_count": 9,
       "resting_count": 0,
       "msg_link": "https://t.me/kulook_chance/6486"
+    },
+    "春梦岛": {
+      "district": "西湖区",
+      "username": "cctv3cb",
+      "working_count": 4,
+      "resting_count": 0,
+      "msg_link": "https://t.me/cctv3cb/33360"
     },
     "橘子汽水": {
       "district": "西湖区",
@@ -225,19 +239,19 @@
       "resting_count": 0,
       "msg_link": "https://t.me/mjls0/58892"
     },
-    "初见": {
-      "district": "钱塘区",
-      "username": "chujian1234567",
-      "working_count": 6,
-      "resting_count": 1,
-      "msg_link": "https://t.me/chujian1234567/108095"
-    },
     "桃井兔": {
       "district": "钱塘区",
       "username": "TJT_daxue",
       "working_count": 6,
       "resting_count": 2,
       "msg_link": "https://t.me/TJT_daxue/6537"
+    },
+    "遇见少女屋": {
+      "district": "钱塘区",
+      "username": "hdybcjj",
+      "working_count": 8,
+      "resting_count": 0,
+      "msg_link": "https://t.me/hdybcjj/1488176"
     }
   }
 }
