@@ -1,327 +1,243 @@
 {
-  "date": "12月31",
+  "date": "1月1",
   "shops": {
     "Labubu": {
       "district": "上城区",
       "username": "labubu7592",
       "working_count": 3,
       "resting_count": 2,
-      "msg_link": "https://t.me/labubu7592/79330"
+      "msg_link": "https://t.me/labubu7592/79480"
     },
     "Miss U": {
       "district": "上城区",
       "username": "MissUjiaoliu",
       "working_count": 4,
       "resting_count": 0,
-      "msg_link": "https://t.me/MissUjiaoliu/34680"
+      "msg_link": "https://t.me/MissUjiaoliu/35023"
     },
     "前女友俱乐部": {
       "district": "上城区",
       "username": "qiannvyou520",
       "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/qiannvyou520/53686"
+      "msg_link": "https://t.me/qiannvyou520/53867"
     },
-    "可可屋": {
+    "四叶草": {
       "district": "上城区",
-      "username": "tianzhilianzhuyou",
-      "working_count": 4,
-      "resting_count": 0,
-      "msg_link": "https://t.me/tianzhilianzhuyou/146369"
-    },
-    "吉野岛": {
-      "district": "上城区",
-      "username": "jiyedao258",
-      "working_count": 2,
-      "resting_count": 0,
-      "msg_link": "https://t.me/jiyedao258/411884"
+      "username": "hangzhousiyecao3",
+      "working_count": 6,
+      "resting_count": 5,
+      "msg_link": "https://t.me/hangzhousiyecao3/161031"
     },
     "塔菲喵": {
       "district": "上城区",
       "username": "ouruola123",
-      "working_count": 9,
+      "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/ouruola123/261695"
+      "msg_link": "https://t.me/ouruola123/261717"
+    },
+    "恋爱物语": {
+      "district": "上城区",
+      "username": "lianaiwuyutyg",
+      "working_count": 4,
+      "resting_count": 0,
+      "msg_link": "https://t.me/lianaiwuyutyg/10944"
     },
     "月兔": {
       "district": "上城区",
       "username": "yuetujjliaoliu",
       "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/yuetujjliaoliu/29661"
+      "msg_link": "https://t.me/yuetujjliaoliu/29837"
     },
     "桃奈奈": {
       "district": "上城区",
       "username": "Taonn7",
-      "working_count": 4,
+      "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/Taonn7/811"
-    },
-    "椿屋": {
-      "district": "上城区",
-      "username": "chunwunp",
-      "working_count": 2,
-      "resting_count": 3,
-      "msg_link": "https://t.me/chunwunp/219"
+      "msg_link": "https://t.me/Taonn7/815"
     },
     "池奈": {
       "district": "上城区",
       "username": "CHINAI_001",
-      "working_count": 2,
+      "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/CHINAI_001/15711"
+      "msg_link": "https://t.me/CHINAI_001/15800"
     },
     "糖老鸭": {
       "district": "上城区",
       "username": "mzjwzgl",
-      "working_count": 6,
+      "working_count": 7,
       "resting_count": 0,
-      "msg_link": "https://t.me/mzjwzgl/13376"
-    },
-    "美高美": {
-      "district": "上城区",
-      "username": "MGM_TG88",
-      "working_count": 3,
-      "resting_count": 0,
-      "msg_link": "https://t.me/MGM_TG88/52789"
+      "msg_link": "https://t.me/mzjwzgl/13509"
     },
     "芒果": {
       "district": "上城区",
       "username": "xnnp001",
-      "working_count": 4,
+      "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/xnnp001/17888"
+      "msg_link": "https://t.me/xnnp001/18011"
     },
     "萌兔": {
       "district": "上城区",
       "username": "hzmtnvpu",
       "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/hzmtnvpu/12852"
+      "msg_link": "https://t.me/hzmtnvpu/12861"
     },
     "西西里": {
       "district": "上城区",
       "username": "xixilinvpupindao888",
-      "working_count": 4,
-      "resting_count": 0,
-      "msg_link": "https://t.me/xixilinvpupindao888/5958"
-    },
-    "棉花糖": {
-      "district": "临平区&其他",
-      "username": "mht96961124",
       "working_count": 7,
-      "resting_count": 4,
-      "msg_link": "https://t.me/mht96961124/40126"
-    },
-    "月光逃离": {
-      "district": "余杭区",
-      "username": "yuxi9258",
-      "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/yuxi9258/4281"
+      "msg_link": "https://t.me/xixilinvpupindao888/5968"
+    },
+    "克拉拉": {
+      "district": "余杭区",
+      "username": "KLLJLQ12",
+      "working_count": 4,
+      "resting_count": 1,
+      "msg_link": "https://t.me/KLLJLQ12/152883"
     },
     "碎碎念": {
       "district": "余杭区",
       "username": "suisuinan",
-      "working_count": 5,
-      "resting_count": 10,
-      "msg_link": "https://t.me/suisuinan/1018"
+      "working_count": 8,
+      "resting_count": 7,
+      "msg_link": "https://t.me/suisuinan/1024"
     },
-    "不晚": {
+    "女儿国": {
       "district": "拱墅区",
-      "username": "buwanlianai2026",
-      "working_count": 2,
+      "username": "nverguo1112",
+      "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/buwanlianai2026/435146"
+      "msg_link": "https://t.me/nverguo1112/76149"
     },
-    "奶芙萌屋": {
+    "安可": {
       "district": "拱墅区",
-      "username": "naifu668855",
-      "working_count": 7,
+      "username": "ankesiying",
+      "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/naifu668855/64042"
+      "msg_link": "https://t.me/ankesiying/1953"
     },
     "星星屋": {
       "district": "拱墅区",
       "username": "bjEverlovenp",
-      "working_count": 1,
+      "working_count": 5,
       "resting_count": 0,
-      "msg_link": "https://t.me/bjEverlovenp/11907"
+      "msg_link": "https://t.me/bjEverlovenp/11914"
     },
     "春上春树": {
       "district": "拱墅区",
       "username": "cscsnpjlq780",
-      "working_count": 2,
+      "working_count": 3,
       "resting_count": 0,
-      "msg_link": "https://t.me/cscsnpjlq780/221815"
+      "msg_link": "https://t.me/cscsnpjlq780/222484"
     },
     "月离": {
       "district": "拱墅区",
       "username": "xjsnxkdj",
       "working_count": 12,
       "resting_count": 0,
-      "msg_link": "https://t.me/xjsnxkdj/142722"
+      "msg_link": "https://t.me/xjsnxkdj/142770"
     },
-    "樱花岛": {
+    "甜屿": {
       "district": "拱墅区",
-      "username": "yhdnppb",
-      "working_count": 16,
-      "resting_count": 0,
-      "msg_link": "https://t.me/yhdnppb/445"
-    },
-    "欢乐岛": {
-      "district": "拱墅区",
-      "username": "wygpb456",
-      "working_count": 2,
-      "resting_count": 7,
-      "msg_link": "https://t.me/wygpb456/2752"
-    },
-    "涩谷SKY": {
-      "district": "拱墅区",
-      "username": "skytyg",
-      "working_count": 11,
-      "resting_count": 0,
-      "msg_link": "https://t.me/skytyg/6860"
-    },
-    "淘气堡": {
-      "district": "拱墅区",
-      "username": "ycy_cos_channel02",
+      "username": "mengyouxianjing1",
       "working_count": 6,
       "resting_count": 0,
-      "msg_link": "https://t.me/ycy_cos_channel02/13500"
-    },
-    "甜甜圈": {
-      "district": "拱墅区",
-      "username": "hzttqnp16888888",
-      "working_count": 9,
-      "resting_count": 1,
-      "msg_link": "https://t.me/hzttqnp16888888/25991"
+      "msg_link": "https://t.me/mengyouxianjing1/240941"
     },
     "童话镇": {
       "district": "拱墅区",
       "username": "tonghuazhen_xiaofeifei",
       "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/tonghuazhen_xiaofeifei/106552"
-    },
-    "胡桃": {
-      "district": "拱墅区",
-      "username": "hutaozhuoyou",
-      "working_count": 8,
-      "resting_count": 0,
-      "msg_link": "https://t.me/hutaozhuoyou/189763"
-    },
-    "薇薇安": {
-      "district": "拱墅区",
-      "username": "weiweiannvpu",
-      "working_count": 1,
-      "resting_count": 0,
-      "msg_link": "https://t.me/weiweiannvpu/7012"
+      "msg_link": "https://t.me/tonghuazhen_xiaofeifei/106660"
     },
     "超萌物": {
       "district": "拱墅区",
       "username": "cmwnp",
       "working_count": 3,
       "resting_count": 4,
-      "msg_link": "https://t.me/cmwnp/598"
+      "msg_link": "https://t.me/cmwnp/604"
     },
     "叶罗丽": {
       "district": "滨江区",
       "username": "ylljlnpgroup",
-      "working_count": 7,
+      "working_count": 9,
       "resting_count": 0,
-      "msg_link": "https://t.me/ylljlnpgroup/206176"
+      "msg_link": "https://t.me/ylljlnpgroup/206429"
+    },
+    "悠觅": {
+      "district": "滨江区",
+      "username": "Youmeenp002",
+      "working_count": 3,
+      "resting_count": 0,
+      "msg_link": "https://t.me/Youmeenp002/164786"
     },
     "慕斯": {
       "district": "滨江区",
       "username": "musinvpult",
       "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/musinvpult/164124"
+      "msg_link": "https://t.me/musinvpult/164853"
     },
     "梵乐": {
       "district": "滨江区",
       "username": "funclub88",
       "working_count": 4,
       "resting_count": 1,
-      "msg_link": "https://t.me/funclub88/175355"
+      "msg_link": "https://t.me/funclub88/175392"
     },
     "玲珑": {
       "district": "滨江区",
       "username": "houlangnvpupaiban",
       "working_count": 4,
       "resting_count": 0,
-      "msg_link": "https://t.me/houlangnvpupaiban/72"
+      "msg_link": "https://t.me/houlangnvpupaiban/74"
     },
-    "元气girl": {
+    "桃幼岛": {
       "district": "萧山区",
-      "username": "yuanqigirl",
+      "username": "ytwjl",
       "working_count": 1,
       "resting_count": 0,
-      "msg_link": "https://t.me/yuanqigirl/68332"
-    },
-    "可琦安": {
-      "district": "萧山区",
-      "username": "keqiansq888",
-      "working_count": 5,
-      "resting_count": 0,
-      "msg_link": "https://t.me/keqiansq888/71448"
-    },
-    "小酒窝": {
-      "district": "萧山区",
-      "username": "Changejieyouchat",
-      "working_count": 1,
-      "resting_count": 0,
-      "msg_link": "https://t.me/Changejieyouchat/945649"
+      "msg_link": "https://t.me/ytwjl/143282"
     },
     "碧蓝之海": {
       "district": "萧山区",
       "username": "hzblzhnppd",
       "working_count": 8,
       "resting_count": 0,
-      "msg_link": "https://t.me/hzblzhnppd/4411"
+      "msg_link": "https://t.me/hzblzhnppd/4425"
     },
     "春梦岛": {
       "district": "西湖区",
       "username": "cctv3cb",
-      "working_count": 4,
+      "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/cctv3cb/34753"
+      "msg_link": "https://t.me/cctv3cb/34907"
     },
     "橘子汽水": {
       "district": "西湖区",
       "username": "jzqspb",
-      "working_count": 4,
+      "working_count": 3,
       "resting_count": 0,
-      "msg_link": "https://t.me/jzqspb/1067"
-    },
-    "爱丽丝": {
-      "district": "西湖区",
-      "username": "ailisizhuoyou1",
-      "working_count": 4,
-      "resting_count": 0,
-      "msg_link": "https://t.me/ailisizhuoyou1/42351"
+      "msg_link": "https://t.me/jzqspb/1071"
     },
     "美汁源": {
       "district": "西湖区",
       "username": "mzynpqyj",
-      "working_count": 4,
+      "working_count": 3,
       "resting_count": 0,
-      "msg_link": "https://t.me/mzynpqyj/49632"
+      "msg_link": "https://t.me/mzynpqyj/50025"
     },
     "萌酱丽莎": {
       "district": "西湖区",
       "username": "mjls0",
-      "working_count": 1,
+      "working_count": 2,
       "resting_count": 0,
-      "msg_link": "https://t.me/mjls0/60492"
-    },
-    "初见": {
-      "district": "钱塘区",
-      "username": "chujian1234567",
-      "working_count": 1,
-      "resting_count": 0,
-      "msg_link": "https://t.me/chujian1234567/130020"
+      "msg_link": "https://t.me/mjls0/60729"
     }
   }
 }
